@@ -2,6 +2,8 @@
 # Built 2026-12-25 from the ironSource/LevelPlay list (docs.unity.com app-ads-txt page).
 OWNERDOMAIN=munngocthach-alt.github.io
 ironsrc.com, 681601, DIRECT
+# Unity Ads (enabled in LevelPlay 2026-12-31: ironSource stops serving): organization core ID
+unity.com, 18968276882133, DIRECT, 96cabb5fbdde37a7
 media.net, 8CUH2L333, RESELLER
 sharethrough.com, 3817, RESELLER, d53b998a7bd4ecd2
 playdigo.com, 1956, RESELLER
